@@ -1,0 +1,8 @@
+{
+  "status": "VALIDATION_CONFIGURATION_FROZEN",
+  "approval_sha256": "52cf8da59dcab0bba7e0a03663b404c8a46d6f116672b1925e1728cfe552f3f8",
+  "freeze_candidate_sha256": "a2c879ace2ab57b7d1dfcf68fbb70bc1f501f597b349e87d632b20087f0402ec",
+  "analysis_protocol_sha256": "ae4b3360ca9837604b9c33340d93ac95e853eec15633ae78c6d802a09212fee4",
+  "test_access": false,
+  "prospective_test": false
+}

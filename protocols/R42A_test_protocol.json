@@ -1,0 +1,120 @@
+{
+  "protocol": {
+    "stage": "R4.2A-E6-frozen-retrospective-test",
+    "freeze_sha256": "d1f1d2be18654f086ce59116294c844e614c21907ff2b18b3a74a861e3cc8548",
+    "approval_sha256": "d2cd84dc24033f4e7df8878e0ba9d69ba934eec523845f7f9884bef18a8ddb91",
+    "training_protocol_sha256": "cd43826355134f0d8dbd71e13dd8ea87d68c1abeba426f2ddebe2bdff1005059",
+    "engine_sha256": "9fe8ec60df62c8512a257b16b5ffdaba3724b9e579fac941f894fbc27f58701c",
+    "test_zip_sha256": "51b8dae831a6c97885508b85507b5a7626ba71c96a6d131df771b8979fe102da",
+    "dataset_seal_sha256": "acd978d0e3b942ae12252df5100818bd5e377be1273aec608355e9c096d70d1e",
+    "r41_manifest_sha256": "f9ed14b9aa6f95d21500417334039917e124546b154c744c6671efe371aa184f",
+    "evaluation": {
+      "nms": true,
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.45,
+      "max_det": 300,
+      "batch": 32,
+      "half": false,
+      "legacy_floor": 0.25,
+      "agnostic_nms": false,
+      "targets": [
+        0.1,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "fp_selection": "per seed and method maximum validation recall at <= target; ties min FP then highest threshold; apply frozen thresholds to test and report achieved FPPI"
+    },
+    "checkpoints": {
+      "0": "7bebd8b1ceb67ff9656c64159572c5b9a6d5dfbfe4fb1676d7fbc03de3b5f2b1",
+      "1": "215ef54364133f160a8e6d88a31789c692450ab61f06ec79bbbc15a6210de4d4",
+      "2": "0753131d0d3202353291d330ac4188641a4352700316093686aeee969147e3e2"
+    },
+    "fppi_thresholds": [
+      {
+        "seed": 0,
+        "method": "E6",
+        "target_fppi": 0.1,
+        "threshold": 0.6496942043304443
+      },
+      {
+        "seed": 0,
+        "method": "E6",
+        "target_fppi": 0.25,
+        "threshold": 0.3765556216239929
+      },
+      {
+        "seed": 0,
+        "method": "E6",
+        "target_fppi": 0.5,
+        "threshold": 0.1965390145778656
+      },
+      {
+        "seed": 0,
+        "method": "E6",
+        "target_fppi": 1.0,
+        "threshold": 0.061835698783397675
+      },
+      {
+        "seed": 1,
+        "method": "E6",
+        "target_fppi": 0.1,
+        "threshold": 0.6876057982444763
+      },
+      {
+        "seed": 1,
+        "method": "E6",
+        "target_fppi": 0.25,
+        "threshold": 0.48761871457099915
+      },
+      {
+        "seed": 1,
+        "method": "E6",
+        "target_fppi": 0.5,
+        "threshold": 0.26629990339279175
+      },
+      {
+        "seed": 1,
+        "method": "E6",
+        "target_fppi": 1.0,
+        "threshold": 0.1149982362985611
+      },
+      {
+        "seed": 2,
+        "method": "E6",
+        "target_fppi": 0.1,
+        "threshold": 0.7019274234771729
+      },
+      {
+        "seed": 2,
+        "method": "E6",
+        "target_fppi": 0.25,
+        "threshold": 0.42268046736717224
+      },
+      {
+        "seed": 2,
+        "method": "E6",
+        "target_fppi": 0.5,
+        "threshold": 0.18354801833629608
+      },
+      {
+        "seed": 2,
+        "method": "E6",
+        "target_fppi": 1.0,
+        "threshold": 0.05920031666755676
+      }
+    ],
+    "environment": {
+      "gpu": "Tesla T4",
+      "torch": "2.14.1+cu130",
+      "cuda": "13.0",
+      "ultralytics": "8.4.224",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3"
+    },
+    "policy": "No test calibration; same person-only evaluator; descriptive source groups"
+  },
+  "protocol_sha256": "f28f1c98c5bd1d0c719df0fd6b10f7cbf6947bb80c0ba184f946d268ed29c160"
+}

@@ -1,0 +1,6 @@
+# CPU replay and smoke tests; reference versions from the frozen experiment.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+# Install a compatible CPU PyTorch from the official PyTorch instructions for smoke.py.
+# R6.0 replay does not require torch. Use Python 3.13 as in the recorded Colab environment.

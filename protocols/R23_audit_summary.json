@@ -1,0 +1,22 @@
+{
+  "status": "REVIEW_PENDING",
+  "images": 1129,
+  "split_counts": {
+    "test": 287,
+    "train": 632,
+    "val": 210
+  },
+  "association_status": {
+    "AUTO_EXACT": 1128,
+    "MANUAL_REQUIRED": 1
+  },
+  "cross_group_candidates": 0,
+  "cross_split_candidates": 0,
+  "review_basis": "0e93e5008f70dbf6ded3f6ccff2987d3f80b2e920c8dad319c4a136728284c09",
+  "limitations": [
+    "historical retrospective data; no untouched prospective test",
+    "one validation group; two test groups",
+    "hash screening cannot establish independence",
+    "near-pixel or ambiguous mappings require human review"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "status": "ALL_SEEDS_COMPLETE",
+  "protocol_sha256": "fc4b552c57ba937eb13b01b591bea5e6c178d76fc3402c26494fad5c0d3ab017",
+  "completed_detector_seeds": [
+    0,
+    1,
+    2
+  ],
+  "summary_sha256": "43ff1a094003f601a83bc03c9c8f80eb02b59ff14a99c5c288e17201f4107098",
+  "records": [
+    {
+      "status": "TRAINING_COMPLETE",
+      "detector_seed": 0,
+      "arht_seed": 42,
+      "protocol_sha256": "fc4b552c57ba937eb13b01b591bea5e6c178d76fc3402c26494fad5c0d3ab017",
+      "r32_checkpoint_sha256": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+      "artifacts": {
+        "arht_inference_bundle.pt": "88e5b542c6c8afcf7d8543162cf0d6916f824361f39da2254d3524e7187622ee",
+        "arht_net_best.pt": "3b61a4053b5bb65d1e73e33c98c1cab317b237e037b6051f6baa81734f21a6cd",
+        "arht_net_last.pt": "0359a1169bb564f0c2fae039454a9660906b828900b79a26a878c38eb561d3ff",
+        "history.csv": "beaafa06e9dd5957f9821fa297d82ead15db2e46bcd6fbc02432ff0caf696d7a",
+        "validation_all_scored.csv": "5b8620f1d038ba03f485e3e2d3d358aa2e54b2c44987745e390c7af931026157",
+        "validation_metrics.json": "39fb0822b3a8d3734cab22eef1d0f9efa60ee1129a4287fe776dc0883dcfc51d",
+        "validation_threshold_curve.csv": "169d84b7d1cb7e118c92b1c6b4d57a8427dda59bb27eaffd6f75d5066346e9ac"
+      }
+    },
+    {
+      "status": "TRAINING_COMPLETE",
+      "detector_seed": 1,
+      "arht_seed": 43,
+      "protocol_sha256": "fc4b552c57ba937eb13b01b591bea5e6c178d76fc3402c26494fad5c0d3ab017",
+      "r32_checkpoint_sha256": "26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648",
+      "artifacts": {
+        "arht_inference_bundle.pt": "236f9eb09ffed97abdc9f9f00b81b2c64acad8962dc996158dff68df22bfa26e",
+        "arht_net_best.pt": "7191e2e00e47fae9c7816cacbb924f17655e509b69ea974e35b46c536f00557a",
+        "arht_net_last.pt": "d36012c923fcedcb8991a9621d11de6052c01db8b1f8567769b23971422d0041",
+        "history.csv": "37ade7d4eb4d973fa11ff73cf3ae118d159abcc5a2bf793c640bf1614fe81969",
+        "validation_all_scored.csv": "9aaf894cd31dbcd33fc7765be2212af2e1c0abec26a840d6635cb7624d484870",
+        "validation_metrics.json": "211e3dc13a4ba496f49bc1d06eb6f8d0ba0f8a0b18af567ce3d619c3b8993067",
+        "validation_threshold_curve.csv": "7da6c4c5f364c66150e8c2114912a4f23305f19d0577bf7d9cc7d01022da0bd0"
+      }
+    },
+    {
+      "status": "TRAINING_COMPLETE",
+      "detector_seed": 2,
+      "arht_seed": 44,
+      "protocol_sha256": "fc4b552c57ba937eb13b01b591bea5e6c178d76fc3402c26494fad5c0d3ab017",
+      "r32_checkpoint_sha256": "ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f",
+      "artifacts": {
+        "arht_inference_bundle.pt": "f7d1d2718af2b71b89feed1ec4e758bad19e162dd576c4c369032438711a7928",
+        "arht_net_best.pt": "7c91d49e75516807a79dcd64f77b1ef3e2ff140118c70a665f4fd323a03569ab",
+        "arht_net_last.pt": "2733d8e567a52b2c0eb10d5a54192463150ca516dac416fed984ad4842857812",
+        "history.csv": "3bb070c8e7d398fb39abef688843695a729e13c0d25fdd9ca92765f1a1ec2c60",
+        "validation_all_scored.csv": "a07656696aab66472ddb5573d29e8bca67d996395d45f8925db6249ea60a5c3d",
+        "validation_metrics.json": "3c5bb9c060d6ec36866eaf0bcefad17dd249aa9b691f2baa575f344bdef17164",
+        "validation_threshold_curve.csv": "ff87ae6e1b5f43e2f66f7783bdefdd8d74cdb9c7775219f86200aec80e5cbff9"
+      }
+    }
+  ],
+  "note": "Validation pair-level only; final fusion calibration pending; no test inference."
+}

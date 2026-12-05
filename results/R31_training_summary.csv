@@ -1,0 +1,4 @@
+﻿seed,completed_epochs,epoch_max_val_map50_95,val_metrics/precision(B),val_metrics/recall(B),val_metrics/mAP50(B),val_metrics/mAP50-95(B),best_pt_sha256,run
+0,100,99,0.89839,0.79876,0.86113,0.47033,dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088,yolo11n_grouped_seed0_a01
+1,100,92,0.89678,0.81357,0.87146,0.47633,26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648,yolo11n_grouped_seed1_a01
+2,97,77,0.87091,0.80617,0.87261,0.47901,ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f,yolo11n_grouped_seed2_a01

@@ -1,0 +1,65 @@
+{
+  "protocol": {
+    "stage": "R3.2",
+    "r31_protocol_sha256": "7297818c5d6534397f73fde76e7e6d7dd978390e01a01e81880717bf40becd07",
+    "dataset_seal_sha256": "acd978d0e3b942ae12252df5100818bd5e377be1273aec608355e9c096d70d1e",
+    "transfer_sha256": "93134f74850d377fecee43b94667972fad854e3ff7672ec206f20aa73cef9b57",
+    "association_zip_sha256": "cda245a5d2b658f326b517bfb8210eb03f96e0e748f63b9655f70aa48f374b06",
+    "checkpoints": {
+      "0": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+      "1": "26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648",
+      "2": "ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f"
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "arht_seed_mapping": {
+      "0": 42,
+      "1": 43,
+      "2": 44
+    },
+    "imgsz": 640,
+    "conf": 0.25,
+    "nms_iou": 0.45,
+    "max_det": 300,
+    "match_iou": 0.5,
+    "feature_clip": 20.0,
+    "feature_names": [
+      "f01_dx_head_to_torso",
+      "f02_dy_head_to_torso",
+      "f03_log_width_ratio",
+      "f04_log_height_ratio",
+      "f05_log_area_ratio",
+      "f06_vertical_gap",
+      "f07_horizontal_overlap",
+      "f08_center_distance",
+      "f09_union_aspect",
+      "f10_union_area_fraction",
+      "f11_head_conf",
+      "f12_torso_conf",
+      "f13_conf_product"
+    ],
+    "target_names": [
+      "t_x1",
+      "t_y1",
+      "t_x2",
+      "t_y2"
+    ],
+    "candidate_policy": "All detected head x torso after common class-aware NMS; no GT-based candidate filtering",
+    "unknown_policy": "Keep unknown in all CSV, exclude from supervised CSV and scaler; regression only positive with person GT",
+    "environment": {
+      "torch": "2.14.1+cu130",
+      "ultralytics": "8.4.224",
+      "cuda": "13.0",
+      "gpu": "Tesla T4",
+      "batch": 32,
+      "device": 0,
+      "numpy": "2.4.6"
+    },
+    "test_policy": "No test inference; train predictions are in-sample, validation predictions held-out source; not prospective",
+    "person_ap_note": "This legacy 0.25 cache is not a full low-confidence AP sweep; later freeze separate common evaluation protocol."
+  },
+  "protocol_sha256": "d468997543f4659d343681c450f9b30e50b1842bc8727b98a4dcf41d02c9f99b"
+}

@@ -1,0 +1,80 @@
+{
+  "status": "ALL_SEEDS_COMPLETE",
+  "protocol_sha256": "7297818c5d6534397f73fde76e7e6d7dd978390e01a01e81880717bf40becd07",
+  "completed_seeds": [
+    0,
+    1,
+    2
+  ],
+  "planned_seeds": [
+    0,
+    1,
+    2
+  ],
+  "records": [
+    {
+      "status": "TRAINING_COMPLETE",
+      "seed": 0,
+      "attempt": "a01",
+      "attempt_reason": "",
+      "protocol_sha256": "7297818c5d6534397f73fde76e7e6d7dd978390e01a01e81880717bf40becd07",
+      "completed_epochs": 100,
+      "checkpoint_policy": "Ultralytics best.pt selected using validation fitness only; report all planned seeds",
+      "artifacts": {
+        "runs/yolo11n_grouped_seed0_a01/args.yaml": "2872d7cd82453996388b397d9d66e68f6f6fcb0ffc546ec5cf0594304121ca26",
+        "runs/yolo11n_grouped_seed0_a01/results.csv": "ac404871cb98fcaefdc69873df59ef406dbb77acf8daf166cdc665b98dabbd8c",
+        "runs/yolo11n_grouped_seed0_a01/weights/best.pt": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+        "runs/yolo11n_grouped_seed0_a01/weights/last.pt": "b79e1c5a41943accadd6bc05569289d0d4eb3e13d4c8732570f47b6f8b2a1fbb",
+        "yolo11n_grouped_seed0_a01.log": "8ac519f62f12189e0bfcdd9d495728e376b7f852724727507d6eb1133fc7b49b",
+        "yolo11n_grouped_seed0_a01_effective.json": "4bff70a8b91a7f4a17db7d6c00c0ea492ef253dc3b41c6aadc69cd623aa9d9ca",
+        "yolo11n_grouped_seed0_a01_fitness.json": "62736fdca57c97de43f73fad38461999504887aad7e088f50550b3c1787e34ae"
+      },
+      "utc": "2026-12-02T08:17:36.141130+00:00"
+    },
+    {
+      "status": "TRAINING_COMPLETE",
+      "seed": 1,
+      "attempt": "a01",
+      "attempt_reason": "",
+      "protocol_sha256": "7297818c5d6534397f73fde76e7e6d7dd978390e01a01e81880717bf40becd07",
+      "completed_epochs": 100,
+      "checkpoint_policy": "Ultralytics best.pt selected using validation fitness only; report all planned seeds",
+      "artifacts": {
+        "runs/yolo11n_grouped_seed1_a01/args.yaml": "df25a353d25fceb08a6e3588caa17193250c5c315797b85a5f3716f8504b16ec",
+        "runs/yolo11n_grouped_seed1_a01/results.csv": "e23f42a3814389aecb45522c2a8d819eb5e0c7940355648d4f3188c8f89f01bf",
+        "runs/yolo11n_grouped_seed1_a01/weights/best.pt": "26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648",
+        "runs/yolo11n_grouped_seed1_a01/weights/last.pt": "a356be59f83a52d91bfa35de84c53dc6719e2cd77e7e3ee2cdec471a782810e1",
+        "yolo11n_grouped_seed1_a01.log": "0cef88cc5cad3a2687b88a5167b4fe39a473fe7ae8b688c7248c698fc6a0cb0d",
+        "yolo11n_grouped_seed1_a01_effective.json": "302f62fab1ef438c2f593cd7fcb52c258e132c90313c56bd84e192b2f9ca9ed3",
+        "yolo11n_grouped_seed1_a01_fitness.json": "11a137dc79ba22d743f79f57dcdd330a180da6c81651607806c8a22556a9542a"
+      },
+      "utc": "2026-12-02T08:44:10.838064+00:00"
+    },
+    {
+      "status": "TRAINING_COMPLETE",
+      "seed": 2,
+      "attempt": "a01",
+      "attempt_reason": "",
+      "protocol_sha256": "7297818c5d6534397f73fde76e7e6d7dd978390e01a01e81880717bf40becd07",
+      "completed_epochs": 97,
+      "checkpoint_policy": "Ultralytics best.pt selected using validation fitness only; report all planned seeds",
+      "artifacts": {
+        "runs/yolo11n_grouped_seed2_a01/args.yaml": "5625461920719ee9dd40eb58fc71cf2fa2ae2d896727057952e1e19c39e84437",
+        "runs/yolo11n_grouped_seed2_a01/results.csv": "934e9a35d97b03e9c2133b4a16ab879d65a7285440e735be4ca1aa0103d075f9",
+        "runs/yolo11n_grouped_seed2_a01/weights/best.pt": "ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f",
+        "runs/yolo11n_grouped_seed2_a01/weights/last.pt": "cbda2c65ebdc149860fa042c7ec50209b6a2ce0decb1772e18bc52d8fdea4693",
+        "yolo11n_grouped_seed2_a01.log": "eaeff0122a3a8e6826dbf3d9b66be3e3317519e820a5e16e57ae2c4b51b2a590",
+        "yolo11n_grouped_seed2_a01_effective.json": "82e715741764c9a864d352362302bcf6824fd937a3651c348cfcf3df49b9c8f1",
+        "yolo11n_grouped_seed2_a01_fitness.json": "da20ef990594438e35f2afb71cc121e5b49da22ea0329127d39359ef6216b3ca"
+      },
+      "utc": "2026-12-02T09:06:13.269924+00:00"
+    }
+  ],
+  "summary_sha256": "37dc3071e3f231ca572735580998d8205edb2c75e45ff2a07a917133e1a23b37",
+  "notes": [
+    "Validation metrics above are three-class built-in Ultralytics metrics, not person-only custom metrics.",
+    "Epoch of maximum validation mAP50–95 is descriptive, not proof of best.pt epoch.",
+    "No test evaluation performed.",
+    "Next: extract train/val predicted pairs per detector seed; train ARHT-Net with fresh scaler and fixed seed mapping; control proposal budget."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "status": "R42B_EXTERNAL_TRANSFER_COMPLETE",
+  "protocol_sha256": "3bd27c6f802a4febcf43e56cad6ad93be83fedb7de2000189f1eda6185b16959",
+  "images": 4370,
+  "person_gt": 99481,
+  "records": [
+    {
+      "protocol_sha256": "3bd27c6f802a4febcf43e56cad6ad93be83fedb7de2000189f1eda6185b16959",
+      "checkpoint_sha256": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+      "family": "yolo11",
+      "seed": 0,
+      "artifacts": {
+        "predictions.jsonl": "0db1dcfaea1d345934aa451d3f1ddf820fe65023dd97339f871ff82d6a581590",
+        "stats.csv": "ee8e5289eeb69b5f50f6e1edf00eb67ac2a8d877cd298f0f8150c052b2b0a6a1"
+      }
+    },
+    {
+      "protocol_sha256": "3bd27c6f802a4febcf43e56cad6ad93be83fedb7de2000189f1eda6185b16959",
+      "checkpoint_sha256": "26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648",
+      "family": "yolo11",
+      "seed": 1,
+      "artifacts": {
+        "predictions.jsonl": "ab94621ce14fe5d5e68a323aff14cb40aeb5098b07c31fb68dea78e0e525207f",
+        "stats.csv": "25d43b9664aa8d27c36b3eca4c46d16e520be72ddff3aec69f01e1e080fb7260"
+      }
+    },
+    {
+      "protocol_sha256": "3bd27c6f802a4febcf43e56cad6ad93be83fedb7de2000189f1eda6185b16959",
+      "checkpoint_sha256": "ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f",
+      "family": "yolo11",
+      "seed": 2,
+      "artifacts": {
+        "predictions.jsonl": "4458dc93f03716157f938252259c912f5e0457a8cb5692d99d3b4e0f3b36e7e4",
+        "stats.csv": "6718d74433e4ac6325aec14014eef4d0124e22b12a22c0f1c68914d6db804a99"
+      }
+    },
+    {
+      "protocol_sha256": "3bd27c6f802a4febcf43e56cad6ad93be83fedb7de2000189f1eda6185b16959",
+      "checkpoint_sha256": "7bebd8b1ceb67ff9656c64159572c5b9a6d5dfbfe4fb1676d7fbc03de3b5f2b1",
+      "family": "yolo26",
+      "seed": 0,
+      "artifacts": {
+        "predictions.jsonl": "e256596bfc64370f477edb5542b473e37df451423d5aaf8b18963358cef0b25e",
+        "stats.csv": "bd92cae428f4cb2fc13592a4d85bafc3057732ab3adc912988442a6d686f119c"
+      }
+    },
+    {
+      "protocol_sha256": "3bd27c6f802a4febcf43e56cad6ad93be83fedb7de2000189f1eda6185b16959",
+      "checkpoint_sha256": "215ef54364133f160a8e6d88a31789c692450ab61f06ec79bbbc15a6210de4d4",
+      "family": "yolo26",
+      "seed": 1,
+      "artifacts": {
+        "predictions.jsonl": "64d5d03c943c73965bf3f2f377b3741f58d7ecc208a2e7364b4541c37f39fefb",
+        "stats.csv": "79c7227eb08ac6f402aa40e4e3a402682f98cb8fa2de217c67542a2e6ff9dd5b"
+      }
+    },
+    {
+      "protocol_sha256": "3bd27c6f802a4febcf43e56cad6ad93be83fedb7de2000189f1eda6185b16959",
+      "checkpoint_sha256": "0753131d0d3202353291d330ac4188641a4352700316093686aeee969147e3e2",
+      "family": "yolo26",
+      "seed": 2,
+      "artifacts": {
+        "predictions.jsonl": "cad4f860244dcb5b7caf2350baff518a5154df11ba3cd2fed7465c4126342197",
+        "stats.csv": "aae158c48c7c8dc9d41865e225c94ca33e44b020d3685fa5713f463d46e9c4a4"
+      }
+    }
+  ],
+  "artifacts": {
+    "R42B_metrics.csv": "3e2cbe8c7d63e27579655f062b4b71df4219d15e1b71a84bcf8045b74382d711",
+    "R42B_aggregate.csv": "d0aeb52df212847ba883f7535ce18cb6d203fd7a418edef45afccd349ee97faa",
+    "R42B_frozen_operating_points.csv": "7ab349368f6a496cbe5bf52b49b69468401addb0e128eb0df50fffec1a5be329",
+    "R42B_frozen_operating_aggregate.csv": "60a960d2b0f5bdf173235ad7625d240a03227afc56a841ad72d2bbdde6b33a97",
+    "R42B_strata.csv": "61cbcc80d6f03909c06756bd4133c13e9a880d139a47b92ac5907a574e0c44ed",
+    "R42B_strata_aggregate.csv": "9f7bda8b7c39524d83439f3697101c10c64e6bdf56db687349db4341cf388dfd",
+    "R42B_curves_descriptive.csv": "b1e30343f713fb8cbaa69b85531047ad6d9a198474584bd80018dca545885036",
+    "R42B_paired_deltas.csv": "bd0b237ada56ef0e546c875fc96f5705db80f3d2333a2bacc36c382fc868a019",
+    "R42B_paired_aggregate.csv": "6efeb6ac835d9d98d8b0af512b21997a451d82bd32319d1b3997347b00ec1fb6",
+    "R42B_cache_stats.csv": "4990e57252b443fe8bac118c9b099e2dcabf6e0b5fe0e9b8154dfaf8a29d6879",
+    "R42B_gt_trace.csv": "907f47151130c12cc4932006b85b0e92d803ce9db2fe96bc5b4bd385d69f25b1",
+    "R42B_recovery.csv": "2a2c164527b8cd10a1131ff8511b92776072a099dc047e36f9572377f3654e90",
+    "R42B_external_protocol.json": "4fc419f08ac78e050aa39544d90c8bd1ee00c9d632a6eb1e3dac423caf1d45c3",
+    "R42B_dataset_preflight.json": "0d26915c746a2a1646a236b2b82ed3082e0129f3e447de292dbb94f4fdb71be5",
+    "R42B_dataset_manifest.csv": "b76ee533ce0b9d4ea01ea89fa3b6af1e6ed24b16e4946d47f18d573881b2e960",
+    "R42B_model_audit.csv": "236467df20d9e152108f3ca56269427398bcdee8fffda06abe1b8889ce1ab96a",
+    "R42B_external_gt.json": "88ce37ddc70d5da6a7ec5adf8415f41bc2f204b2153bcb8b021de1dbe3bf333b"
+  },
+  "limitations": [
+    "Custom clipped full-body AP/MR, not official CrowdHuman leaderboard metrics",
+    "Campus-trained frozen models; external validation split used only for transfer",
+    "Visibility/scale recall strata are descriptive; repeated seeds share images",
+    "No torso annotations; visible body is not torso",
+    "Upstream pretraining overlap with external images not excluded",
+    "No external threshold calibration"
+  ]
+}

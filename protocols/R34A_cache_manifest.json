@@ -1,0 +1,52 @@
+{
+  "status": "ALL_SEEDS_COMPLETE",
+  "protocol_sha256": "f3d59cfb844d57f62499771050f36a2a525fea22d14b6697be664371c45d0072",
+  "completed_seeds": [
+    0,
+    1,
+    2
+  ],
+  "summary_sha256": "57f54ff16ec2be42ba367e0a372eabd9905f45c2fc34aae6ac71702d069b479a",
+  "regression_summary_sha256": "09b1e37807e19ab4ab2379028283235c30f2ed34b204a7f052289ce8d4e6ff1b",
+  "model_audit_sha256": "7a18c5861acb6fa497dbb429a23683df25c8765cb93397dd8fca11228f7a0464",
+  "validation_gt_sha256": "f40d955d597811e8956df32b26ce6081d0a67da25a5055a4d501e71c7a62e6d7",
+  "records": [
+    {
+      "status": "CACHE_COMPLETE",
+      "detector_seed": 0,
+      "protocol_sha256": "f3d59cfb844d57f62499771050f36a2a525fea22d14b6697be664371c45d0072",
+      "checkpoint_sha256": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+      "bundle_sha256": "88e5b542c6c8afcf7d8543162cf0d6916f824361f39da2254d3524e7187622ee",
+      "artifacts": {
+        "validation_predictions.jsonl": "4dc1737b335548de44448ad699515b1e641421961ea70563d9ea4f36a87daacb",
+        "validation_pairs.jsonl": "e3cf921704d2be399f7bfa5cfde0fca2f135391158448c12b9aa18b24ee80f51",
+        "R34A_image_stats.csv": "52c860af9179781a019defdeefdce90e913fba182d67a803a91de326eb1e1b68"
+      }
+    },
+    {
+      "status": "CACHE_COMPLETE",
+      "detector_seed": 1,
+      "protocol_sha256": "f3d59cfb844d57f62499771050f36a2a525fea22d14b6697be664371c45d0072",
+      "checkpoint_sha256": "26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648",
+      "bundle_sha256": "236f9eb09ffed97abdc9f9f00b81b2c64acad8962dc996158dff68df22bfa26e",
+      "artifacts": {
+        "validation_predictions.jsonl": "2a94dcd1953c50df05b2c01910c5a3bb1a37874026b661cd2b7aa3ccffa1cc4f",
+        "validation_pairs.jsonl": "90d3d8b36cc119becb7559ea258a039d3ac59252e94a85867191ef102364da65",
+        "R34A_image_stats.csv": "e9097f29ac25e1c2b8a85512368d9367b058aec3f9983a53e1750434b9376794"
+      }
+    },
+    {
+      "status": "CACHE_COMPLETE",
+      "detector_seed": 2,
+      "protocol_sha256": "f3d59cfb844d57f62499771050f36a2a525fea22d14b6697be664371c45d0072",
+      "checkpoint_sha256": "ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f",
+      "bundle_sha256": "f7d1d2718af2b71b89feed1ec4e758bad19e162dd576c4c369032438711a7928",
+      "artifacts": {
+        "validation_predictions.jsonl": "9092bb9b0555291da9afb117dac74e4d04eb15b990b93181bc4e390fe9e1232c",
+        "validation_pairs.jsonl": "ebd083669b9cd2c1f5c86f9a019b8fa532dbf7d209457988e35c0a92068788f4",
+        "R34A_image_stats.csv": "3a60007222c332ac1649700eedaef6a2dba3da2d7b4bde57d2cfb23c4af09d52"
+      }
+    }
+  ],
+  "note": "Validation cache only; final fusion thresholds not selected; no test access."
+}

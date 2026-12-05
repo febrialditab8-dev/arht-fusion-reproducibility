@@ -1,0 +1,27 @@
+{
+  "status": "R5_RETROSPECTIVE_DIAGNOSTIC_COMPLETE",
+  "r41_manifest_sha256": "f9ed14b9aa6f95d21500417334039917e124546b154c744c6671efe371aa184f",
+  "protocol_sha256": "fd0c848c05a0e258aa4a0d50d63f02ebc8934f13d34dcff2e636f5ec356144d9",
+  "config": {
+    "relation": 0.92,
+    "dup": 0.05,
+    "fusion": 0.75
+  },
+  "match_iou": 0.5,
+  "artifacts": {
+    "R5_gt_trace.csv": "9dcef1621a3bda057e46fe8da79e588ffaf8335f87314a736c70db7c58380d63",
+    "R5_detection_trace.csv": "f55147fbdf91d8d7cb83c888f5563d5e97d393072c9acd175458954cef541b4c",
+    "R5_replay_audit.csv": "4901076287edb2cc82d911373a022c4cd0d9dd207cbda48f600692c052cad31b",
+    "R5_recovery_summary.csv": "2b80c673bc121975339bc57074176ed26b8e8067263d9984f5fc296714aa1c76",
+    "R5_attrition.csv": "a1b91fe415d59f7daf838d4ea7c04ff6bed9371ad971f71661ddc5fcdaaeded1",
+    "R5_first_blocker.csv": "ef3bbb7fd9efa5b22199cf633c33ca74372d1c3271750fd13850029d5eb079f6",
+    "R5_localization.csv": "cbfdab62033eecd71d6aa8b62a10c17e3c5043f73aaea0dc92637fc9066d54ce"
+  },
+  "limitations": [
+    "GT-aware diagnostics only; not deployable oracle",
+    "Conditional on existing annotations, cache floors, matching and predicted parts",
+    "Any-box coverage ignores identity and conflicts; not realizable recall",
+    "Three seeds share same two test source groups",
+    "No recalibration or new inference"
+  ]
+}

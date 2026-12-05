@@ -1,0 +1,35 @@
+{
+  "status": "RELEASE_CANDIDATE_LOCAL_CHECKS_PASS",
+  "notebooks": 20,
+  "protocol_digests_verified": 10,
+  "original_function_fingerprints_verified": 3,
+  "synthetic_cpu_smoke": "PASS",
+  "r60_replay": {
+    "tables": 7,
+    "frozen_points": 324,
+    "campus_descriptive_points": 324,
+    "external_descriptive_points": 36,
+    "parity": "numeric; tolerance rtol=1e-10, atol=1e-12"
+  },
+  "upstream_inventory_rows": 222,
+  "upstream_inventory_status": {
+    "not_included": 145,
+    "verified_included": 74,
+    "verified_gzip_payload": 3
+  },
+  "core_private_assets_expected": 17,
+  "core_private_assets_verified_here": 0,
+  "local_test_environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "limitations": [
+    "No GPU training or inference run in this release assembly.",
+    "Core private assets are not included and their actual bytes were not accessed.",
+    "Author permissions, licenses, anonymization, access route and GitHub publication pending.",
+    "Original upstream notebooks require staged files and original protocols; not a fully self-contained retraining bundle."
+  ]
+}

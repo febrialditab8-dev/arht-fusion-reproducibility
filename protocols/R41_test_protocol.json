@@ -1,0 +1,616 @@
+{
+  "protocol": {
+    "stage": "R4.1-frozen-retrospective-test",
+    "freeze_sha256": "417c31ddbb3dbcfff5972881e60798a90673e272a3f139f2e3cd1a79c67751c1",
+    "approval_sha256": "52cf8da59dcab0bba7e0a03663b404c8a46d6f116672b1925e1728cfe552f3f8",
+    "analysis_protocol_sha256": "ae4b3360ca9837604b9c33340d93ac95e853eec15633ae78c6d802a09212fee4",
+    "engine_sha256": "9fe8ec60df62c8512a257b16b5ffdaba3724b9e579fac941f894fbc27f58701c",
+    "test_zip_sha256": "51b8dae831a6c97885508b85507b5a7626ba71c96a6d131df771b8979fe102da",
+    "dataset_seal_sha256": "acd978d0e3b942ae12252df5100818bd5e377be1273aec608355e9c096d70d1e",
+    "checkpoints": {
+      "0": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+      "1": "26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648",
+      "2": "ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f"
+    },
+    "bundles": {
+      "0": "88e5b542c6c8afcf7d8543162cf0d6916f824361f39da2254d3524e7187622ee",
+      "1": "236f9eb09ffed97abdc9f9f00b81b2c64acad8962dc996158dff68df22bfa26e",
+      "2": "f7d1d2718af2b71b89feed1ec4e758bad19e162dd576c4c369032438711a7928"
+    },
+    "cfg": {
+      "relation": 0.92,
+      "dup": 0.05,
+      "fusion": 0.75
+    },
+    "control_budget": 3,
+    "fp_thresholds": [
+      {
+        "seed": 0,
+        "method": "E1",
+        "target_fppi": 0.1,
+        "threshold": 0.6955776214599609
+      },
+      {
+        "seed": 0,
+        "method": "E1",
+        "target_fppi": 0.25,
+        "threshold": 0.4404950141906738
+      },
+      {
+        "seed": 0,
+        "method": "E1",
+        "target_fppi": 0.5,
+        "threshold": 0.1980810612440109
+      },
+      {
+        "seed": 0,
+        "method": "E1",
+        "target_fppi": 1.0,
+        "threshold": 0.0521075576543808
+      },
+      {
+        "seed": 0,
+        "method": "E2",
+        "target_fppi": 0.1,
+        "threshold": 0.8041542768478394
+      },
+      {
+        "seed": 0,
+        "method": "E2",
+        "target_fppi": 0.25,
+        "threshold": 0.7299272418022156
+      },
+      {
+        "seed": 0,
+        "method": "E2",
+        "target_fppi": 0.5,
+        "threshold": 0.5594459772109985
+      },
+      {
+        "seed": 0,
+        "method": "E2",
+        "target_fppi": 1.0,
+        "threshold": 0.1798430383205413
+      },
+      {
+        "seed": 0,
+        "method": "E3",
+        "target_fppi": 0.1,
+        "threshold": 0.7897372245788574
+      },
+      {
+        "seed": 0,
+        "method": "E3",
+        "target_fppi": 0.25,
+        "threshold": 0.6089739799499512
+      },
+      {
+        "seed": 0,
+        "method": "E3",
+        "target_fppi": 0.5,
+        "threshold": 0.2763309776782989
+      },
+      {
+        "seed": 0,
+        "method": "E3",
+        "target_fppi": 1.0,
+        "threshold": 0.0702555254101753
+      },
+      {
+        "seed": 0,
+        "method": "E4",
+        "target_fppi": 0.1,
+        "threshold": 0.7897372245788574
+      },
+      {
+        "seed": 0,
+        "method": "E4",
+        "target_fppi": 0.25,
+        "threshold": 0.605161726474762
+      },
+      {
+        "seed": 0,
+        "method": "E4",
+        "target_fppi": 0.5,
+        "threshold": 0.2763309776782989
+      },
+      {
+        "seed": 0,
+        "method": "E4",
+        "target_fppi": 1.0,
+        "threshold": 0.0702555254101753
+      },
+      {
+        "seed": 0,
+        "method": "E5",
+        "target_fppi": 0.1,
+        "threshold": 0.7897372245788574
+      },
+      {
+        "seed": 0,
+        "method": "E5",
+        "target_fppi": 0.25,
+        "threshold": 0.6089739799499512
+      },
+      {
+        "seed": 0,
+        "method": "E5",
+        "target_fppi": 0.5,
+        "threshold": 0.2763309776782989
+      },
+      {
+        "seed": 0,
+        "method": "E5",
+        "target_fppi": 1.0,
+        "threshold": 0.0702555254101753
+      },
+      {
+        "seed": 0,
+        "method": "C1",
+        "target_fppi": 0.1,
+        "threshold": 0.8290050029754639
+      },
+      {
+        "seed": 0,
+        "method": "C1",
+        "target_fppi": 0.25,
+        "threshold": 0.8082549571990967
+      },
+      {
+        "seed": 0,
+        "method": "C1",
+        "target_fppi": 0.5,
+        "threshold": 0.7713730335235596
+      },
+      {
+        "seed": 0,
+        "method": "C1",
+        "target_fppi": 1.0,
+        "threshold": 0.3640720546245575
+      },
+      {
+        "seed": 0,
+        "method": "C2",
+        "target_fppi": 0.1,
+        "threshold": 0.8909035325050354
+      },
+      {
+        "seed": 0,
+        "method": "C2",
+        "target_fppi": 0.25,
+        "threshold": 0.7639598846435547
+      },
+      {
+        "seed": 0,
+        "method": "C2",
+        "target_fppi": 0.5,
+        "threshold": 0.4014341235160827
+      },
+      {
+        "seed": 0,
+        "method": "C2",
+        "target_fppi": 1.0,
+        "threshold": 0.0879570767283439
+      },
+      {
+        "seed": 0,
+        "method": "C3",
+        "target_fppi": 0.1,
+        "threshold": 0.8041542768478394
+      },
+      {
+        "seed": 0,
+        "method": "C3",
+        "target_fppi": 0.25,
+        "threshold": 0.7044422030448914
+      },
+      {
+        "seed": 0,
+        "method": "C3",
+        "target_fppi": 0.5,
+        "threshold": 0.4014341235160827
+      },
+      {
+        "seed": 0,
+        "method": "C3",
+        "target_fppi": 1.0,
+        "threshold": 0.0879570767283439
+      },
+      {
+        "seed": 1,
+        "method": "E1",
+        "target_fppi": 0.1,
+        "threshold": 0.670695424079895
+      },
+      {
+        "seed": 1,
+        "method": "E1",
+        "target_fppi": 0.25,
+        "threshold": 0.4608665406703949
+      },
+      {
+        "seed": 1,
+        "method": "E1",
+        "target_fppi": 0.5,
+        "threshold": 0.1703100800514221
+      },
+      {
+        "seed": 1,
+        "method": "E1",
+        "target_fppi": 1.0,
+        "threshold": 0.0499552749097347
+      },
+      {
+        "seed": 1,
+        "method": "E2",
+        "target_fppi": 0.1,
+        "threshold": 0.7877838015556335
+      },
+      {
+        "seed": 1,
+        "method": "E2",
+        "target_fppi": 0.25,
+        "threshold": 0.7251543998718262
+      },
+      {
+        "seed": 1,
+        "method": "E2",
+        "target_fppi": 0.5,
+        "threshold": 0.5720518231391907
+      },
+      {
+        "seed": 1,
+        "method": "E2",
+        "target_fppi": 1.0,
+        "threshold": 0.1805941313505172
+      },
+      {
+        "seed": 1,
+        "method": "E3",
+        "target_fppi": 0.1,
+        "threshold": 0.7840098738670349
+      },
+      {
+        "seed": 1,
+        "method": "E3",
+        "target_fppi": 0.25,
+        "threshold": 0.624565839767456
+      },
+      {
+        "seed": 1,
+        "method": "E3",
+        "target_fppi": 0.5,
+        "threshold": 0.2558020651340484
+      },
+      {
+        "seed": 1,
+        "method": "E3",
+        "target_fppi": 1.0,
+        "threshold": 0.0685635358095169
+      },
+      {
+        "seed": 1,
+        "method": "E4",
+        "target_fppi": 0.1,
+        "threshold": 0.7840098738670349
+      },
+      {
+        "seed": 1,
+        "method": "E4",
+        "target_fppi": 0.25,
+        "threshold": 0.624565839767456
+      },
+      {
+        "seed": 1,
+        "method": "E4",
+        "target_fppi": 0.5,
+        "threshold": 0.2558020651340484
+      },
+      {
+        "seed": 1,
+        "method": "E4",
+        "target_fppi": 1.0,
+        "threshold": 0.0685635358095169
+      },
+      {
+        "seed": 1,
+        "method": "E5",
+        "target_fppi": 0.1,
+        "threshold": 0.7840098738670349
+      },
+      {
+        "seed": 1,
+        "method": "E5",
+        "target_fppi": 0.25,
+        "threshold": 0.624565839767456
+      },
+      {
+        "seed": 1,
+        "method": "E5",
+        "target_fppi": 0.5,
+        "threshold": 0.2558020651340484
+      },
+      {
+        "seed": 1,
+        "method": "E5",
+        "target_fppi": 1.0,
+        "threshold": 0.0685635358095169
+      },
+      {
+        "seed": 1,
+        "method": "C1",
+        "target_fppi": 0.1,
+        "threshold": 0.8177843689918518
+      },
+      {
+        "seed": 1,
+        "method": "C1",
+        "target_fppi": 0.25,
+        "threshold": 0.7975068688392639
+      },
+      {
+        "seed": 1,
+        "method": "C1",
+        "target_fppi": 0.5,
+        "threshold": 0.757038414478302
+      },
+      {
+        "seed": 1,
+        "method": "C1",
+        "target_fppi": 1.0,
+        "threshold": 0.336593359708786
+      },
+      {
+        "seed": 1,
+        "method": "C2",
+        "target_fppi": 0.1,
+        "threshold": 0.8808909058570862
+      },
+      {
+        "seed": 1,
+        "method": "C2",
+        "target_fppi": 0.25,
+        "threshold": 0.7223190069198608
+      },
+      {
+        "seed": 1,
+        "method": "C2",
+        "target_fppi": 0.5,
+        "threshold": 0.3674213290214538
+      },
+      {
+        "seed": 1,
+        "method": "C2",
+        "target_fppi": 1.0,
+        "threshold": 0.0968176946043968
+      },
+      {
+        "seed": 1,
+        "method": "C3",
+        "target_fppi": 0.1,
+        "threshold": 0.7853591442108154
+      },
+      {
+        "seed": 1,
+        "method": "C3",
+        "target_fppi": 0.25,
+        "threshold": 0.6777450442314148
+      },
+      {
+        "seed": 1,
+        "method": "C3",
+        "target_fppi": 0.5,
+        "threshold": 0.3674213290214538
+      },
+      {
+        "seed": 1,
+        "method": "C3",
+        "target_fppi": 1.0,
+        "threshold": 0.0968176946043968
+      },
+      {
+        "seed": 2,
+        "method": "E1",
+        "target_fppi": 0.1,
+        "threshold": 0.6975870728492737
+      },
+      {
+        "seed": 2,
+        "method": "E1",
+        "target_fppi": 0.25,
+        "threshold": 0.4812588691711426
+      },
+      {
+        "seed": 2,
+        "method": "E1",
+        "target_fppi": 0.5,
+        "threshold": 0.289976954460144
+      },
+      {
+        "seed": 2,
+        "method": "E1",
+        "target_fppi": 1.0,
+        "threshold": 0.1247408241033554
+      },
+      {
+        "seed": 2,
+        "method": "E2",
+        "target_fppi": 0.1,
+        "threshold": 0.7769493460655212
+      },
+      {
+        "seed": 2,
+        "method": "E2",
+        "target_fppi": 0.25,
+        "threshold": 0.7027604579925537
+      },
+      {
+        "seed": 2,
+        "method": "E2",
+        "target_fppi": 0.5,
+        "threshold": 0.5837920308113098
+      },
+      {
+        "seed": 2,
+        "method": "E2",
+        "target_fppi": 1.0,
+        "threshold": 0.3214515745639801
+      },
+      {
+        "seed": 2,
+        "method": "E3",
+        "target_fppi": 0.1,
+        "threshold": 0.765290379524231
+      },
+      {
+        "seed": 2,
+        "method": "E3",
+        "target_fppi": 0.25,
+        "threshold": 0.5809586048126221
+      },
+      {
+        "seed": 2,
+        "method": "E3",
+        "target_fppi": 0.5,
+        "threshold": 0.3383575081825256
+      },
+      {
+        "seed": 2,
+        "method": "E3",
+        "target_fppi": 1.0,
+        "threshold": 0.1371003985404968
+      },
+      {
+        "seed": 2,
+        "method": "E4",
+        "target_fppi": 0.1,
+        "threshold": 0.765290379524231
+      },
+      {
+        "seed": 2,
+        "method": "E4",
+        "target_fppi": 0.25,
+        "threshold": 0.5809586048126221
+      },
+      {
+        "seed": 2,
+        "method": "E4",
+        "target_fppi": 0.5,
+        "threshold": 0.3383575081825256
+      },
+      {
+        "seed": 2,
+        "method": "E4",
+        "target_fppi": 1.0,
+        "threshold": 0.1371003985404968
+      },
+      {
+        "seed": 2,
+        "method": "E5",
+        "target_fppi": 0.1,
+        "threshold": 0.765290379524231
+      },
+      {
+        "seed": 2,
+        "method": "E5",
+        "target_fppi": 0.25,
+        "threshold": 0.5809586048126221
+      },
+      {
+        "seed": 2,
+        "method": "E5",
+        "target_fppi": 0.5,
+        "threshold": 0.3383575081825256
+      },
+      {
+        "seed": 2,
+        "method": "E5",
+        "target_fppi": 1.0,
+        "threshold": 0.1371003985404968
+      },
+      {
+        "seed": 2,
+        "method": "C1",
+        "target_fppi": 0.1,
+        "threshold": 0.8030988574028015
+      },
+      {
+        "seed": 2,
+        "method": "C1",
+        "target_fppi": 0.25,
+        "threshold": 0.7880896329879761
+      },
+      {
+        "seed": 2,
+        "method": "C1",
+        "target_fppi": 0.5,
+        "threshold": 0.7413923144340515
+      },
+      {
+        "seed": 2,
+        "method": "C1",
+        "target_fppi": 1.0,
+        "threshold": 0.4130828976631164
+      },
+      {
+        "seed": 2,
+        "method": "C2",
+        "target_fppi": 0.1,
+        "threshold": 0.8552215099334717
+      },
+      {
+        "seed": 2,
+        "method": "C2",
+        "target_fppi": 0.25,
+        "threshold": 0.7637299299240112
+      },
+      {
+        "seed": 2,
+        "method": "C2",
+        "target_fppi": 0.5,
+        "threshold": 0.4685976803302765
+      },
+      {
+        "seed": 2,
+        "method": "C2",
+        "target_fppi": 1.0,
+        "threshold": 0.1750627011060714
+      },
+      {
+        "seed": 2,
+        "method": "C3",
+        "target_fppi": 0.1,
+        "threshold": 0.7715092301368713
+      },
+      {
+        "seed": 2,
+        "method": "C3",
+        "target_fppi": 0.25,
+        "threshold": 0.6860147714614868
+      },
+      {
+        "seed": 2,
+        "method": "C3",
+        "target_fppi": 0.5,
+        "threshold": 0.4479230642318725
+      },
+      {
+        "seed": 2,
+        "method": "C3",
+        "target_fppi": 1.0,
+        "threshold": 0.1750627011060714
+      }
+    ],
+    "environment": {
+      "torch": "2.14.1+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA L4",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "ultralytics": "8.4.224"
+    },
+    "test_policy": "no calibration; test group descriptive metrics; no test-derived deployment threshold"
+  },
+  "protocol_sha256": "fd0c848c05a0e258aa4a0d50d63f02ebc8934f13d34dcff2e636f5ec356144d9"
+}

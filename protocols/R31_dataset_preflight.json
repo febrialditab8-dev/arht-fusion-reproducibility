@@ -1,0 +1,22 @@
+{
+  "status": "COLAB_DEVELOPMENT_PREFLIGHT_PASS",
+  "dataset_seal_sha256": "acd978d0e3b942ae12252df5100818bd5e377be1273aec608355e9c096d70d1e",
+  "approval_sha256": "d0fe08fc81e42b616d841f5739bb57737419b02081de730661d3d3b5b4c4835b",
+  "transfer_sha256": "93134f74850d377fecee43b94667972fad854e3ff7672ec206f20aa73cef9b57",
+  "verified_development_images": 842,
+  "local_report": {
+    "status": "DATASET_PREFLIGHT_PASS",
+    "dataset_seal_sha256": "acd978d0e3b942ae12252df5100818bd5e377be1273aec608355e9c096d70d1e",
+    "approval_sha256": "d0fe08fc81e42b616d841f5739bb57737419b02081de730661d3d3b5b4c4835b",
+    "verified_images": 1129,
+    "split_counts": {
+      "train": 632,
+      "val": 210,
+      "test": 287
+    },
+    "test_use": "local byte integrity only; no test images or labels included in transfer",
+    "utc": "2026-12-02T03:42:10.528301+00:00"
+  },
+  "test_use": "local integrity report only; no test image or label bytes on Colab",
+  "utc": "2026-12-02T07:46:00.493981+00:00"
+}

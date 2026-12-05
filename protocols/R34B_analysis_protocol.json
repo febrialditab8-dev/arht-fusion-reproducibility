@@ -1,0 +1,69 @@
+{
+  "protocol": {
+    "stage": "R3.4B",
+    "cache_protocol": "f3d59cfb844d57f62499771050f36a2a525fea22d14b6697be664371c45d0072",
+    "cache_manifest_sha256": "f6a8c85f2e34645ffec099dca5873f7333177a262167abc8b93a20f0d5a5cea7",
+    "cache_summary_sha256": "57f54ff16ec2be42ba367e0a372eabd9905f45c2fc34aae6ac71702d069b479a",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "primary_seed": 0,
+    "legacy_direct_floor": 0.25,
+    "ranked_direct_floor": 0.001,
+    "duplicate_reference_floor": 0.25,
+    "relation_grid": [
+      0.85,
+      0.92,
+      0.97
+    ],
+    "dup_grid": [
+      0.05,
+      0.1,
+      0.15,
+      0.2
+    ],
+    "fusion_grid": [
+      0.35,
+      0.45,
+      0.55,
+      0.65,
+      0.75
+    ],
+    "legacy_E2": {
+      "fusion": 0.3,
+      "dup": 0.25,
+      "nms": 0.4,
+      "matching": "none; score-sorted geometry gate"
+    },
+    "calibration": "E5 maximize mean validation F1 at IoU .50 across all 3 runs; ties lower mean FPPI, higher relation, higher fusion, lower dup; same selected config for E3-E5",
+    "control_primary_budget": 3,
+    "control_sensitivity_budgets": [
+      1,
+      3,
+      5
+    ],
+    "control_duplicate": 0.25,
+    "control_nms": 0.4,
+    "control_policy": "Exact k=min(H,T,budget) Hungarian on all pairs before duplicate and NMS; no score gate. Only rank score changes C1-C3; post-filter counts may differ.",
+    "fppi_targets": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "fppi_selection": "per seed and method maximum validation recall at <= target; ties min FP then highest threshold; apply frozen thresholds to test and report achieved FPPI",
+    "ap": "custom 101-point interpolated AP, IoU 0.50:0.05:0.95, score-sorted matching best unmatched GT, deterministic ties image ID and detection order, no crowd/ignore or extra max det",
+    "tracks": "legacy E1-E5 direct>=.25; ranked E1-E5/C1-C3 direct>=.001 with suppression reference>=.25; E3-E5 retain calibrated relation/fusion gates, AP is pipeline-restricted",
+    "unknown": "all cached candidates, no GT filtering; GT only for metrics/calibration",
+    "scope": "validation SG_S06 only; retrospective test not accessed",
+    "engine_sha256": "9fe8ec60df62c8512a257b16b5ffdaba3724b9e579fac941f894fbc27f58701c",
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3"
+    }
+  },
+  "protocol_sha256": "ae4b3360ca9837604b9c33340d93ac95e853eec15633ae78c6d802a09212fee4"
+}

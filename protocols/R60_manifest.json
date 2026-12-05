@@ -1,0 +1,44 @@
+{
+  "status": "R60_DESCRIPTIVE_MATCHED_FPPI_COMPLETE",
+  "inputs_sha256": {
+    "R41_test_curves_descriptive.csv": "0fe242b8408cd7eefdb2d76875b7b123a19be412b7407aa0ff2dce9a0e0fae90",
+    "R42A_test_curves_descriptive.csv": "ef94a700656f656427e27fb4960babd9847805d627ff87c409df859d797549d7",
+    "R42B_curves_descriptive.csv": "b1e30343f713fb8cbaa69b85531047ad6d9a198474584bd80018dca545885036",
+    "R41_fppi_operating_points.csv": "883bc1a6f0861d58dac5054ea426fc8a3b648f59a4b5f44365b25096a092c57d",
+    "R42A_test_fppi_operating_points.csv": "87c518967ba59d22075fb3dc07c248c7f2468a944946dc91a086f145debd4135"
+  },
+  "campus_curve_rows": 202257,
+  "crowdhuman_curve_rows": 1089672,
+  "frozen_campus_replay_pass": 324,
+  "artifacts": {
+    "R60_campus_points.csv": {
+      "rows": 324,
+      "sha256": "f7f1c09268ab7aaa9f5181b3d35887bd5930a48cd3f6dd7149e1a1750439d908"
+    },
+    "R60_campus_aggregate.csv": {
+      "rows": 108,
+      "sha256": "d4704d5eb5c04c608bf032c34f024899b42bac03b50a7085598b3731370fe152"
+    },
+    "R60_campus_paired.csv": {
+      "rows": 180,
+      "sha256": "ea092fe579dfa773e70220c149ba598ec29385623744b4333bf87a51b9cddf9a"
+    },
+    "R60_campus_paired_aggregate.csv": {
+      "rows": 60,
+      "sha256": "1fd8d26751238d6ffed9a304a48589ea2c77ef049796fab6e27d63523e6ead1b"
+    },
+    "R60_campus_frozen_replay.csv": {
+      "rows": 324,
+      "sha256": "c099038976c98a44449cdbf87c559df0f2f2b9bb0843a6ef01c5d99452370f75"
+    },
+    "R60_crowdhuman_points.csv": {
+      "rows": 36,
+      "sha256": "6aeba266182eb0e6288ea49601c03ede5b328c4429491219ceece0722f03df61"
+    },
+    "R60_crowdhuman_aggregate.csv": {
+      "rows": 12,
+      "sha256": "768357e1197088572ec53433a01b9f648576c545458d23f121c041128d73b1b8"
+    }
+  },
+  "policy": "Post-hoc descriptive common FPPI ceilings; no deployment threshold selection; same saved curves; seed SD is descriptive."
+}

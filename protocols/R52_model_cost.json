@@ -1,0 +1,13 @@
+{
+  "yolo_parameters": 2605369,
+  "yolo_runtime_parameters_after_predict": 2605369,
+  "arht_parameters": 4309,
+  "combined_parameters": 2609678,
+  "parameter_overhead_pct": 0.16538924044924155,
+  "arht_linear_macs_per_pair": 3984,
+  "arht_linear_flops_per_pair_2_per_mac": 7968,
+  "arht_fp32_parameter_bytes": 17236,
+  "joint_process_peak_torch_allocated_bytes": 69208576,
+  "joint_process_peak_torch_reserved_bytes": 92274688,
+  "note": "Linear MACs exclude bias, nonlinearities, LayerNorm, feature construction, matching and suppression. No total YOLO FLOPs estimate. Joint peak includes both loaded models and is not incremental per method."
+}

@@ -1,0 +1,8 @@
+﻿assigned_split,source_group_id,images,head,torso,person
+test,SG_S05,182,1058,813,524
+test,SG_S07,105,437,371,286
+train,SG_S01,334,956,832,621
+train,SG_S02,14,79,73,58
+train,SG_S03,283,1355,1111,777
+train,SG_S04,1,4,0,0
+val,SG_S06,210,937,862,714

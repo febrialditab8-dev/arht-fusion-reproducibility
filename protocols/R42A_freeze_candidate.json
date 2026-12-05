@@ -1,0 +1,112 @@
+{
+  "status": "E6_VALIDATION_FREEZE_CANDIDATE",
+  "protocol_sha256": "cd43826355134f0d8dbd71e13dd8ea87d68c1abeba426f2ddebe2bdff1005059",
+  "engine_sha256": "9fe8ec60df62c8512a257b16b5ffdaba3724b9e579fac941f894fbc27f58701c",
+  "records": [
+    {
+      "seed": 0,
+      "checkpoint_sha256": "7bebd8b1ceb67ff9656c64159572c5b9a6d5dfbfe4fb1676d7fbc03de3b5f2b1",
+      "predictions_file": "validation_seed0.jsonl",
+      "predictions_sha256": "ae622ec43cbb027bcfa2d706fd1e59f72cadc870a82dd699bbd6f679b09c9c4e"
+    },
+    {
+      "seed": 1,
+      "checkpoint_sha256": "215ef54364133f160a8e6d88a31789c692450ab61f06ec79bbbc15a6210de4d4",
+      "predictions_file": "validation_seed1.jsonl",
+      "predictions_sha256": "4d29221cf156c20eaba0c7908045018df19b1425ea07939b69b711fda81d7526"
+    },
+    {
+      "seed": 2,
+      "checkpoint_sha256": "0753131d0d3202353291d330ac4188641a4352700316093686aeee969147e3e2",
+      "predictions_file": "validation_seed2.jsonl",
+      "predictions_sha256": "2eb5a885b6f09a447f229156520d99740830648792f1c8cc6485c8e14ddfe199"
+    }
+  ],
+  "artifacts": {
+    "R42A_training_protocol.json": "7ef315976909f58ed787a7e3ee4255fa704bacfce73bb1ce8d4e176801203186",
+    "R42A_training_summary.csv": "bda21c41a8dbffc882ec5146f3c5ddacc47c0d9bbed617aff6f41b5aadaeaa07",
+    "R42A_training_manifest.json": "44820ff4de1ef36d5faa59302d75a7b09d36c14e87149159152d2b7bb881dcac",
+    "R42A_validation_gt.json": "f40d955d597811e8956df32b26ce6081d0a67da25a5055a4d501e71c7a62e6d7",
+    "R42A_validation_metrics.csv": "19ee5f17dea9d6b508d32ec52958be789054dea7b839b01427b0217574568908",
+    "R42A_validation_aggregate.csv": "7d8f44188e2d2098d66221630c63dba4d1aa9e7471a70e9441620464131a8503",
+    "R42A_validation_fppi_operating_points.csv": "e1a4ecb41643cadb25a285b73196c5cb34315f77e3a8ed3d0784a260a67050da",
+    "R42A_validation_curves.csv": "bc6ad86a42b3c846e399f4e8c9ae217717822ed2e76427ff0a42eb1c8b9fa641",
+    "R42A_validation_cache_stats.csv": "d363d33dd367a28ea02e4f60114d4f870b2d21e1fe8f3a9ca8c70f3e55efdc3d"
+  },
+  "fppi_thresholds": [
+    {
+      "seed": 0,
+      "method": "E6",
+      "target_fppi": 0.1,
+      "threshold": 0.6496942043304443
+    },
+    {
+      "seed": 0,
+      "method": "E6",
+      "target_fppi": 0.25,
+      "threshold": 0.3765556216239929
+    },
+    {
+      "seed": 0,
+      "method": "E6",
+      "target_fppi": 0.5,
+      "threshold": 0.1965390145778656
+    },
+    {
+      "seed": 0,
+      "method": "E6",
+      "target_fppi": 1.0,
+      "threshold": 0.061835698783397675
+    },
+    {
+      "seed": 1,
+      "method": "E6",
+      "target_fppi": 0.1,
+      "threshold": 0.6876057982444763
+    },
+    {
+      "seed": 1,
+      "method": "E6",
+      "target_fppi": 0.25,
+      "threshold": 0.48761871457099915
+    },
+    {
+      "seed": 1,
+      "method": "E6",
+      "target_fppi": 0.5,
+      "threshold": 0.26629990339279175
+    },
+    {
+      "seed": 1,
+      "method": "E6",
+      "target_fppi": 1.0,
+      "threshold": 0.1149982362985611
+    },
+    {
+      "seed": 2,
+      "method": "E6",
+      "target_fppi": 0.1,
+      "threshold": 0.7019274234771729
+    },
+    {
+      "seed": 2,
+      "method": "E6",
+      "target_fppi": 0.25,
+      "threshold": 0.42268046736717224
+    },
+    {
+      "seed": 2,
+      "method": "E6",
+      "target_fppi": 0.5,
+      "threshold": 0.18354801833629608
+    },
+    {
+      "seed": 2,
+      "method": "E6",
+      "target_fppi": 1.0,
+      "threshold": 0.05920031666755676
+    }
+  ],
+  "scope": "Retrospective additional comparator; test not accessed by this notebook; freeze before E6 test inference; no test calibration",
+  "approval_sha256": "d2cd84dc24033f4e7df8878e0ba9d69ba934eec523845f7f9884bef18a8ddb91"
+}

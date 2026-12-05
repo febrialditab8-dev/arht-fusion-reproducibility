@@ -1,0 +1,61 @@
+{
+  "status": "FROZEN_RETROSPECTIVE_TEST_COMPLETE",
+  "protocol_sha256": "fd0c848c05a0e258aa4a0d50d63f02ebc8934f13d34dcff2e636f5ec356144d9",
+  "approval_sha256": "52cf8da59dcab0bba7e0a03663b404c8a46d6f116672b1925e1728cfe552f3f8",
+  "prospective_test": false,
+  "images": 287,
+  "person_gt": 810,
+  "records": [
+    {
+      "status": "CACHE_COMPLETE",
+      "detector_seed": 0,
+      "protocol_sha256": "fd0c848c05a0e258aa4a0d50d63f02ebc8934f13d34dcff2e636f5ec356144d9",
+      "checkpoint_sha256": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+      "bundle_sha256": "88e5b542c6c8afcf7d8543162cf0d6916f824361f39da2254d3524e7187622ee",
+      "artifacts": {
+        "test_predictions.jsonl": "3ac5ed223089d6bd70a1feef1275b2e9b7202142826b2d61ca39a08725219e88",
+        "test_pairs.jsonl": "c4e483c80f836af09e1d0bfdd8f0f949e7be51fff3adbfdffeedb95bc5efaa3f",
+        "R41_image_stats.csv": "b755b67d4858b59a2a123bb56c2dd0733e8a29c7c2836c779548e5cd760f3f19"
+      }
+    },
+    {
+      "status": "CACHE_COMPLETE",
+      "detector_seed": 1,
+      "protocol_sha256": "fd0c848c05a0e258aa4a0d50d63f02ebc8934f13d34dcff2e636f5ec356144d9",
+      "checkpoint_sha256": "26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648",
+      "bundle_sha256": "236f9eb09ffed97abdc9f9f00b81b2c64acad8962dc996158dff68df22bfa26e",
+      "artifacts": {
+        "test_predictions.jsonl": "5427e6da8c7c0f8570abacb1e63e260a0038261d9d1129abb898648a61102456",
+        "test_pairs.jsonl": "db20da0abcda590b695df05d3daf23e48e1bad534d2a95fbf3b41e6adc556400",
+        "R41_image_stats.csv": "4df2388fba7991bf7e899ea53c5dac2f003f57527ad8b2fcf4c4e9020faf5b0d"
+      }
+    },
+    {
+      "status": "CACHE_COMPLETE",
+      "detector_seed": 2,
+      "protocol_sha256": "fd0c848c05a0e258aa4a0d50d63f02ebc8934f13d34dcff2e636f5ec356144d9",
+      "checkpoint_sha256": "ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f",
+      "bundle_sha256": "f7d1d2718af2b71b89feed1ec4e758bad19e162dd576c4c369032438711a7928",
+      "artifacts": {
+        "test_predictions.jsonl": "102d356eac31515adbd61afdc3687d9a9b1ae56791d9030b1ed0d253b365ee9e",
+        "test_pairs.jsonl": "045cb92e4650cd8d918724e4c64e7a1b03c8d64635e9e97411257489fef16b6d",
+        "R41_image_stats.csv": "16009924a7e3a4569ec7f58d513b27c9795517b90a906516fe1acb3486d8ba92"
+      }
+    }
+  ],
+  "artifacts": {
+    "R41_test_protocol.json": "e4ece1c580829b13a19cea1d676a04b185aecca4348cc8625b5b424e50e7107e",
+    "R41_test_gt.json": "5b3ebddd9815b8f062d201c4c27174f355922981c0969770247cc222f80de408",
+    "R41_test_metrics.csv": "ad97b2dfb86a2b6dd7e09c668a09b68c95b71a7ddfbf5b1ef0ebded6503da2a1",
+    "R41_test_aggregate.csv": "24595239d8bffd663fa3bef6616ee8263bb200e1bda0e61ff8ef84cd218ac525",
+    "R41_fppi_operating_points.csv": "883bc1a6f0861d58dac5054ea426fc8a3b648f59a4b5f44365b25096a092c57d",
+    "R41_fppi_aggregate.csv": "c380e71a35fe358ac75272c3c1ca93975a95491420732c0e15f562ff1f6f1d8c",
+    "R41_attrition_per_image.csv": "aed721224774ca9daeb835f397922b5fd427f9cba41548feb673cadee8575a2f",
+    "R41_attrition_summary.csv": "a467254ba2f2af1cbac2a950cb7c85a76e7581230c136a077b146caa295061e3",
+    "R41_budget_sensitivity.csv": "61d0637c99059f879f9d449365bba8a76fbe90b544016f5720eaa3d96f0e649c",
+    "R41_paired_deltas.csv": "97aeb2f0f8fadb3a67f9d636e6ae8ffb98ccb70a907aa1c77d59c041ccca9c0a",
+    "R41_test_curves_descriptive.csv": "0fe242b8408cd7eefdb2d76875b7b123a19be412b7407aa0ff2dce9a0e0fae90",
+    "R41_cache_stats.csv": "1289e466fa15e1b35ab31626ce8523449024e8e3397590736820dd7b2d9e0915"
+  },
+  "note": "Test curves descriptive only; FPPI operating points use frozen validation thresholds. No test calibration. Two test groups; seed SD not generalization CI."
+}

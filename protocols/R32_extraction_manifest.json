@@ -1,0 +1,66 @@
+{
+  "status": "ALL_SEEDS_COMPLETE",
+  "protocol_sha256": "d468997543f4659d343681c450f9b30e50b1842bc8727b98a4dcf41d02c9f99b",
+  "completed_seeds": [
+    0,
+    1,
+    2
+  ],
+  "summary_sha256": "b4ff16ae35d40c8a7134662a2e1fda2c9605202ec43837b9f70a16222a7b2fcb",
+  "records": [
+    {
+      "status": "EXTRACTION_COMPLETE",
+      "seed": 0,
+      "checkpoint_sha256": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+      "protocol_sha256": "d468997543f4659d343681c450f9b30e50b1842bc8727b98a4dcf41d02c9f99b",
+      "artifacts": {
+        "R32_seed_summary.csv": "7722d005799ecdb20a19ff765916f72effc01f0ba73a37c86d532529bb8ce9e0",
+        "feature_scaler_train.json": "e9d3335b4d98bca0e1085ff7e730b75aa0a79f80b255b8ac43e9ba243ef4a5d1",
+        "predicted_pair_image_stats_train.csv": "96863127c759500c33a972d278d2c3f836f7c6412d3ab53466db0be0ac9d1843",
+        "predicted_pair_image_stats_val.csv": "079407593f213e573baf1730c74e3de115456ecf2b72476a61475e36e64c854a",
+        "predicted_pairs_train_all.csv": "1cc4b2bd4a2b0eda4c56bcbe7528bf2ed5e539e03ced6edc71824b276a1f6a51",
+        "predicted_pairs_train_labeled.csv": "88e31965ac6e3c4531a2a30a62cb1c809188667293a9060ab16ff9dee16f247a",
+        "predicted_pairs_val_all.csv": "8c6b7ea6d1bed2e8437afc7d62090910af4bea08d34e45e787fd1e9fe06a80cc",
+        "predicted_pairs_val_labeled.csv": "1483e2a60b8092ef904bbb46a66a62f92fb984b2a18c973523f3e277f8857390",
+        "predictions_train.jsonl": "02ed71021eae96767b418dfdc089845786b858e241d845a05e0acc6ddf31fcba",
+        "predictions_val.jsonl": "687df942c35c6a160e9a8def84fd6f7f42c2e09dbe137cc94ecf1af40e6d6d8a"
+      }
+    },
+    {
+      "status": "EXTRACTION_COMPLETE",
+      "seed": 1,
+      "checkpoint_sha256": "26b40605b73d6477a675d4ca3815cdb42c22aa97450b4f8f26459543d5bc7648",
+      "protocol_sha256": "d468997543f4659d343681c450f9b30e50b1842bc8727b98a4dcf41d02c9f99b",
+      "artifacts": {
+        "R32_seed_summary.csv": "51c7bdcbbee9d00962aae907316a77d97ad995d6a15984f566794c1cb6b229c6",
+        "feature_scaler_train.json": "b15d7b7382f9e9eaf7cd4d3e935fe2813a2685c4f6da13efaf8143371c3578c7",
+        "predicted_pair_image_stats_train.csv": "1db9884dd434e55ab960d61b1a64ad506623f808235d333bdcdac9876ae286a1",
+        "predicted_pair_image_stats_val.csv": "faec97e739315a1d4895b5100d73e0ad9fc8c211f2d7b7c83f804244d499535f",
+        "predicted_pairs_train_all.csv": "7faa41f8330c8d09e04e5aa70311537fa69fa20012bdf4bb5cafbe4701588ac1",
+        "predicted_pairs_train_labeled.csv": "eadf4d3f87dfae3ccf3a97a72050ec8b3651edd5805fac977c69a8c9a48d03c4",
+        "predicted_pairs_val_all.csv": "fa0d76cd8bfdfac06a0f6cc72c2e635d763174c77e4b7ce750eda217f6157103",
+        "predicted_pairs_val_labeled.csv": "7ca345be299d8b8413fc340765504c1c3d05b82a4911882991e2c7b2e345aaa3",
+        "predictions_train.jsonl": "191170b110bfdfa8c7549324a1750a7022421f525c57ed9b28b18e9baafced50",
+        "predictions_val.jsonl": "b7183e3cefa7d32229deb25f4ed810d5d0cbd5ef6b25c41e6a47ed2a6d711d64"
+      }
+    },
+    {
+      "status": "EXTRACTION_COMPLETE",
+      "seed": 2,
+      "checkpoint_sha256": "ac19c4158848e906d771552f188f52f7142b19c51b84e70fcc4457830ef2612f",
+      "protocol_sha256": "d468997543f4659d343681c450f9b30e50b1842bc8727b98a4dcf41d02c9f99b",
+      "artifacts": {
+        "R32_seed_summary.csv": "563911850a4e3870b72782689cc2fb4516182492242b92d1ba5b5ecd54c07748",
+        "feature_scaler_train.json": "fb9fded14e249531d396985d3b6c684b5b8e711df36c4d95e1f85de8e4e9b969",
+        "predicted_pair_image_stats_train.csv": "7dfff1276f5f7395df837f53787df045a90c84ab5110a7ba9c84fe60f7f57ea3",
+        "predicted_pair_image_stats_val.csv": "2b12295814ca82b8caab29a75939b368e602a0ed5ed492d1a2ebfe695bd319fe",
+        "predicted_pairs_train_all.csv": "4259566cf99f5ced2ee3aa9172522ff39e0a29684a2d5f36652e0c97d444b073",
+        "predicted_pairs_train_labeled.csv": "a4b76fb2a6122156d925b3736d9d1e08e0fbc4e582967ee6030a09db58f57b1d",
+        "predicted_pairs_val_all.csv": "6b9b917efba34d778cf133a5fae1fbe9c60396becd30486fe7df51fb62f16e5e",
+        "predicted_pairs_val_labeled.csv": "d8242f5e83a52693e22baf52260f554cb6981a38c47ff575d3730d45c3000db1",
+        "predictions_train.jsonl": "a5f3cf8323873c9ed9c6fe8f5c542e02db137ebadbd08efe56bb4f5082925c20",
+        "predictions_val.jsonl": "cd2b8115fa0b86fc4da2d19cf117a287bd779d3793b32611671fea844df2990d"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "status": "E6_FROZEN_RETROSPECTIVE_TEST_COMPLETE",
+  "protocol_sha256": "f28f1c98c5bd1d0c719df0fd6b10f7cbf6947bb80c0ba184f946d268ed29c160",
+  "approval_sha256": "d2cd84dc24033f4e7df8878e0ba9d69ba934eec523845f7f9884bef18a8ddb91",
+  "records": [
+    {
+      "seed": 0,
+      "protocol_sha256": "f28f1c98c5bd1d0c719df0fd6b10f7cbf6947bb80c0ba184f946d268ed29c160",
+      "checkpoint_sha256": "7bebd8b1ceb67ff9656c64159572c5b9a6d5dfbfe4fb1676d7fbc03de3b5f2b1",
+      "predictions_file": "test_seed0.jsonl",
+      "predictions_sha256": "4bb6b65154ca93aecbfa674e3cf7ee0ff8faf59bd6972a74ce9bfe048f53bd04",
+      "stats_file": "test_seed0_stats.csv",
+      "stats_sha256": "193c4f02f56cd93c61f7ca47a2eaf80b9f1f9f21a77b4e4e00caf3b68e8e6f6e"
+    },
+    {
+      "seed": 1,
+      "protocol_sha256": "f28f1c98c5bd1d0c719df0fd6b10f7cbf6947bb80c0ba184f946d268ed29c160",
+      "checkpoint_sha256": "215ef54364133f160a8e6d88a31789c692450ab61f06ec79bbbc15a6210de4d4",
+      "predictions_file": "test_seed1.jsonl",
+      "predictions_sha256": "477cb0a6e6170496b6c13659481129bd1f08be344d38de8ab4f4ea5f3a7c00ba",
+      "stats_file": "test_seed1_stats.csv",
+      "stats_sha256": "78ffd558993091e54df1a055bb2e88858f2d35916a347fb1c1c89f2562161b6e"
+    },
+    {
+      "seed": 2,
+      "protocol_sha256": "f28f1c98c5bd1d0c719df0fd6b10f7cbf6947bb80c0ba184f946d268ed29c160",
+      "checkpoint_sha256": "0753131d0d3202353291d330ac4188641a4352700316093686aeee969147e3e2",
+      "predictions_file": "test_seed2.jsonl",
+      "predictions_sha256": "4df9473f786dd3c5a1c2bca9e2fdcaf4129848e19470933abfce2ad2e82a5f79",
+      "stats_file": "test_seed2_stats.csv",
+      "stats_sha256": "c99a812d3d320f0f8edc789fee2c15d127e071800dae32605b21bfafdd9f8b09"
+    }
+  ],
+  "images": 287,
+  "person_gt": 810,
+  "artifacts": {
+    "R42A_test_metrics.csv": "8898d27a0f45c8cbe73d7f0d6dc535129c51d32b833da895d35c728cf45db876",
+    "R42A_test_fppi_operating_points.csv": "87c518967ba59d22075fb3dc07c248c7f2468a944946dc91a086f145debd4135",
+    "R42A_test_curves_descriptive.csv": "ef94a700656f656427e27fb4960babd9847805d627ff87c409df859d797549d7",
+    "R42A_test_cache_stats.csv": "f3e08019e8fed2e0d59c99548ec8fb3f35062e6422af43b88d382beb431f20dc",
+    "R42A_comparison_metrics.csv": "bed2205dc51341da1fb7d14f8ddbd8c77ce5ecbfe1eac10aba671a64510a4306",
+    "R42A_comparison_aggregate.csv": "574b3fc9c846cc409a2d91f011fc1c8d9de476c5c4e8019b13e799143e44773d",
+    "R42A_comparison_fppi_aggregate.csv": "e05042ff25fa5c7f25da978ef7818049ca497e87fe45bd7bddb57aa08a0ad766",
+    "R42A_paired_deltas.csv": "1335110bc74c114e4805323be86a128f85a931f5189ffe49744125490db0baca",
+    "R42A_paired_aggregate.csv": "b52913d5f0213f7eaa44e3383a77935255d3a5b30e7fddbe2321cf525454f825",
+    "R42A_frozen_config.json": "d1f1d2be18654f086ce59116294c844e614c21907ff2b18b3a74a861e3cc8548",
+    "R42A_test_protocol.json": "edee4ab67ae31db20f2af046163facb58b674ef0ab42bbea31e4d005d256f316",
+    "R42A_test_gt.json": "5b3ebddd9815b8f062d201c4c27174f355922981c0969770247cc222f80de408"
+  },
+  "limitations": [
+    "Additional retrospective comparator; prior E1/E5 results known",
+    "No test-derived threshold selection",
+    "Source group results and seed SD descriptive only",
+    "Different architecture, pretraining and loss; matched fine-tuning budget"
+  ]
+}

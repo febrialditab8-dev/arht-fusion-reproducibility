@@ -1,0 +1,20 @@
+{
+  "status": "R52_LATENCY_COMPLETE",
+  "protocol_sha256": "18282609eacf4463011cd11fed932323e265c73c4a5aa94a222d8ebcf77c28fe",
+  "artifacts": {
+    "R52_latency_protocol.json": "b9b7f2abd63fb6516e4389a3298c0b202b72adbbbea401c209ab1705708dda70",
+    "R52_latency_raw.csv": "ab4aff37e104fca2650a11e14607f660dbefc674eb3057317d54957ced348dec",
+    "R52_model_cost.json": "a18927d833d0502668d33b862eaf235a8a761b767a73a55cbb4cb7368cddff2a",
+    "R52_latency_summary.csv": "ba5d5a342798add333addb13a729edb168b25d7cd9821e69c47eb2f30883319d",
+    "R52_paired_overhead.csv": "161972514946c3399f8edc7b58cdf3ad74a23f2c6465eb72ec0d08401b885124",
+    "R52_repeat_summary.csv": "ab2221c52601c779a03c3557241e81950ef1c43b99525949045f377df03dd77d"
+  },
+  "limitations": [
+    "One primary model pair; same images repeated, not independent samples",
+    "Single-image FP32 synchronized timing; not batched throughput",
+    "RAM inputs exclude disk IO and decode; timings include detector preprocessing/postprocessing and CPU conversion",
+    "E5 uses shared reference pair scorer including auxiliary geometry fields; not optimized minimal latency",
+    "No calibration or change to R41 accuracy results; no inference accuracy claim from timing run",
+    "FPS is reciprocal mean serial latency; not streaming throughput"
+  ]
+}

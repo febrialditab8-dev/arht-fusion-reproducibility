@@ -1,0 +1,284 @@
+{
+  "protocol": {
+    "stage": "R4.2B-external-transfer",
+    "dataset": {
+      "status": "R42B_DATASET_AUDIT_PASS",
+      "images": 4370,
+      "zip_sha256": "c0ab99bb80ac162cd3efdf94a1a6100c4f059a61d69596412c6b44ebc20d1363",
+      "odgt_sha256": "be422c79a190ff7e30fe5cbd74cbf45a2dadda6c5af58c6ec11a038ba2993c04",
+      "counts": {
+        "valid_person": 99481,
+        "visibility_high_visibility": 48774,
+        "scale_large": 49995,
+        "visibility_low_visibility": 25179,
+        "visibility_medium_visibility": 25528,
+        "ignore_regions": 28229,
+        "scale_medium": 24867,
+        "scale_small": 24619,
+        "ignored_no_valid_region": 6
+      },
+      "gt_sha256": "88ce37ddc70d5da6a7ec5adf8415f41bc2f204b2153bcb8b021de1dbe3bf333b",
+      "image_manifest_sha256": "b76ee533ce0b9d4ea01ea89fa3b6af1e6ed24b16e4946d47f18d573881b2e960"
+    },
+    "model_audit_sha256": "236467df20d9e152108f3ca56269427398bcdee8fffda06abe1b8889ce1ab96a",
+    "engine_sha256": "9fe8ec60df62c8512a257b16b5ffdaba3724b9e579fac941f894fbc27f58701c",
+    "external_evaluator_sha256": "5de8d695e9567d8c21dc55b6525e41f76ee95bc4893eb603d6122043323e767c",
+    "fusion_functions_sha256": "afbd56774e138e327992773a20aad33d3f025ee90ddf797497d4a9e00bfa213c",
+    "cfg": {
+      "relation": 0.92,
+      "dup": 0.05,
+      "fusion": 0.75
+    },
+    "thresholds": [
+      {
+        "seed": 0,
+        "method": "E1",
+        "target_fppi": 0.1,
+        "threshold": 0.6955776214599609
+      },
+      {
+        "seed": 0,
+        "method": "E1",
+        "target_fppi": 0.25,
+        "threshold": 0.4404950141906738
+      },
+      {
+        "seed": 0,
+        "method": "E1",
+        "target_fppi": 0.5,
+        "threshold": 0.1980810612440109
+      },
+      {
+        "seed": 0,
+        "method": "E1",
+        "target_fppi": 1.0,
+        "threshold": 0.0521075576543808
+      },
+      {
+        "seed": 0,
+        "method": "E5",
+        "target_fppi": 0.1,
+        "threshold": 0.7897372245788574
+      },
+      {
+        "seed": 0,
+        "method": "E5",
+        "target_fppi": 0.25,
+        "threshold": 0.6089739799499512
+      },
+      {
+        "seed": 0,
+        "method": "E5",
+        "target_fppi": 0.5,
+        "threshold": 0.2763309776782989
+      },
+      {
+        "seed": 0,
+        "method": "E5",
+        "target_fppi": 1.0,
+        "threshold": 0.0702555254101753
+      },
+      {
+        "seed": 0,
+        "method": "E6",
+        "target_fppi": 0.1,
+        "threshold": 0.6496942043304443
+      },
+      {
+        "seed": 0,
+        "method": "E6",
+        "target_fppi": 0.25,
+        "threshold": 0.3765556216239929
+      },
+      {
+        "seed": 0,
+        "method": "E6",
+        "target_fppi": 0.5,
+        "threshold": 0.1965390145778656
+      },
+      {
+        "seed": 0,
+        "method": "E6",
+        "target_fppi": 1.0,
+        "threshold": 0.061835698783397675
+      },
+      {
+        "seed": 1,
+        "method": "E1",
+        "target_fppi": 0.1,
+        "threshold": 0.670695424079895
+      },
+      {
+        "seed": 1,
+        "method": "E1",
+        "target_fppi": 0.25,
+        "threshold": 0.4608665406703949
+      },
+      {
+        "seed": 1,
+        "method": "E1",
+        "target_fppi": 0.5,
+        "threshold": 0.1703100800514221
+      },
+      {
+        "seed": 1,
+        "method": "E1",
+        "target_fppi": 1.0,
+        "threshold": 0.0499552749097347
+      },
+      {
+        "seed": 1,
+        "method": "E5",
+        "target_fppi": 0.1,
+        "threshold": 0.7840098738670349
+      },
+      {
+        "seed": 1,
+        "method": "E5",
+        "target_fppi": 0.25,
+        "threshold": 0.624565839767456
+      },
+      {
+        "seed": 1,
+        "method": "E5",
+        "target_fppi": 0.5,
+        "threshold": 0.2558020651340484
+      },
+      {
+        "seed": 1,
+        "method": "E5",
+        "target_fppi": 1.0,
+        "threshold": 0.0685635358095169
+      },
+      {
+        "seed": 1,
+        "method": "E6",
+        "target_fppi": 0.1,
+        "threshold": 0.6876057982444763
+      },
+      {
+        "seed": 1,
+        "method": "E6",
+        "target_fppi": 0.25,
+        "threshold": 0.48761871457099915
+      },
+      {
+        "seed": 1,
+        "method": "E6",
+        "target_fppi": 0.5,
+        "threshold": 0.26629990339279175
+      },
+      {
+        "seed": 1,
+        "method": "E6",
+        "target_fppi": 1.0,
+        "threshold": 0.1149982362985611
+      },
+      {
+        "seed": 2,
+        "method": "E1",
+        "target_fppi": 0.1,
+        "threshold": 0.6975870728492737
+      },
+      {
+        "seed": 2,
+        "method": "E1",
+        "target_fppi": 0.25,
+        "threshold": 0.4812588691711426
+      },
+      {
+        "seed": 2,
+        "method": "E1",
+        "target_fppi": 0.5,
+        "threshold": 0.289976954460144
+      },
+      {
+        "seed": 2,
+        "method": "E1",
+        "target_fppi": 1.0,
+        "threshold": 0.1247408241033554
+      },
+      {
+        "seed": 2,
+        "method": "E5",
+        "target_fppi": 0.1,
+        "threshold": 0.765290379524231
+      },
+      {
+        "seed": 2,
+        "method": "E5",
+        "target_fppi": 0.25,
+        "threshold": 0.5809586048126221
+      },
+      {
+        "seed": 2,
+        "method": "E5",
+        "target_fppi": 0.5,
+        "threshold": 0.3383575081825256
+      },
+      {
+        "seed": 2,
+        "method": "E5",
+        "target_fppi": 1.0,
+        "threshold": 0.1371003985404968
+      },
+      {
+        "seed": 2,
+        "method": "E6",
+        "target_fppi": 0.1,
+        "threshold": 0.7019274234771729
+      },
+      {
+        "seed": 2,
+        "method": "E6",
+        "target_fppi": 0.25,
+        "threshold": 0.42268046736717224
+      },
+      {
+        "seed": 2,
+        "method": "E6",
+        "target_fppi": 0.5,
+        "threshold": 0.18354801833629608
+      },
+      {
+        "seed": 2,
+        "method": "E6",
+        "target_fppi": 1.0,
+        "threshold": 0.05920031666755676
+      }
+    ],
+    "inference": {
+      "imgsz": 640,
+      "resize": "stretch OpenCV INTER_LINEAR; ignore EXIF orientation",
+      "conf": 0.001,
+      "part_conf": 0.25,
+      "nms_iou": 0.45,
+      "maxdet": 300,
+      "batch": 32,
+      "half": false,
+      "agnostic_nms": false,
+      "e6_nms": true
+    },
+    "evaluation": {
+      "target": "clipped fbox in stretched coordinates",
+      "ignore": "tag mask or extra.ignore==1; full box, visible fallback if invalid; valid unmatched IoU priority then ignore IoA >=.50",
+      "ap": "custom 101-point IoU .50:.95; not official benchmark AP",
+      "lamr": "descriptive geometric mean of miss rates at 9 FPPI anchors .01..1",
+      "visibility": "clipped visible area / clipped full area, capped at 1; unknown if no valid visible box; bins <.5, [.5,.8), >=.8",
+      "scale": "clipped stretched height <64, [64,128), >=128 px",
+      "strata": "GT-level recall from overall matching only",
+      "policy": "No external tuning; no prospective campus claim"
+    },
+    "environment": {
+      "gpu": "Tesla T4",
+      "torch": "2.14.1+cu130",
+      "cuda": "13.0",
+      "ultralytics": "8.4.224",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "opencv": "4.14.0"
+    }
+  },
+  "protocol_sha256": "3bd27c6f802a4febcf43e56cad6ad93be83fedb7de2000189f1eda6185b16959"
+}

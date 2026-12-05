@@ -1,0 +1,53 @@
+{
+  "protocol": {
+    "stage": "R5.2-latency",
+    "r41_manifest_sha256": "f9ed14b9aa6f95d21500417334039917e124546b154c744c6671efe371aa184f",
+    "r41_protocol_sha256": "fd0c848c05a0e258aa4a0d50d63f02ebc8934f13d34dcff2e636f5ec356144d9",
+    "engine_sha256": "9fe8ec60df62c8512a257b16b5ffdaba3724b9e579fac941f894fbc27f58701c",
+    "test_zip_sha256": "51b8dae831a6c97885508b85507b5a7626ba71c96a6d131df771b8979fe102da",
+    "checkpoint_sha256": "dfb946acbace9fea44c06bd7fb74986c79899ce70872c61543cfb4a385f6c088",
+    "bundle_sha256": "88e5b542c6c8afcf7d8543162cf0d6916f824361f39da2254d3524e7187622ee",
+    "cfg": {
+      "relation": 0.92,
+      "dup": 0.05,
+      "fusion": 0.75
+    },
+    "seed": 0,
+    "arht_seed": 42,
+    "images": 287,
+    "repeats": 3,
+    "warmup_per_method": 20,
+    "batch": 1,
+    "order_seed": 2026,
+    "imgsz": 640,
+    "det_conf": 0.001,
+    "pair_conf": 0.25,
+    "det_nms": 0.45,
+    "max_det": 300,
+    "half": false,
+    "track": "legacy",
+    "methods": [
+      "E1",
+      "E5"
+    ],
+    "timing": "perf_counter_ns; CUDA sync at start and each stage boundary; decoded BGR in RAM; alternating method order; no disk IO or metrics; exact shared pair scoring implementation (includes diagnostic geometry fields)",
+    "environment": {
+      "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+      "torch": "2.14.1+cu130",
+      "cuda": "13.0",
+      "gpu": "Tesla T4",
+      "gpu_memory_bytes": 15637086208,
+      "cpu": "x86_64",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "ultralytics": "8.4.224",
+      "opencv": "4.14.0",
+      "torch_threads": 4,
+      "opencv_threads": 1,
+      "nvidia_smi": "Tesla T4, 580.82.07"
+    }
+  },
+  "protocol_sha256": "18282609eacf4463011cd11fed932323e265c73c4a5aa94a222d8ebcf77c28fe"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "R51_DIAGNOSTIC_COMPLETE",
+  "r5_manifest_sha256": "ef010b125aef9f873f7b136dd3c75b98a5a0a9acfbbbb0a8de7e22e587e8e1e3",
+  "r41_protocol_sha256": "fd0c848c05a0e258aa4a0d50d63f02ebc8934f13d34dcff2e636f5ec356144d9",
+  "artifacts": {
+    "R51_fusion_diagnostics.csv": "f337d69a7f101b7e3b07dcac49e25ea69ace025595360b34ac1dc8766eef98b3",
+    "R51_fp_geometry_summary.csv": "c4850b71a65cf45fab900ad7e52fb6b0b30ddba344d8a398b4f5460f14841f24",
+    "R51_pair_geometry_by_group.csv": "cffb18c7d314ecc25087ec091d0df9633f70b143177eb29ba990d89ab1becfe9",
+    "R51_exception_cases.csv": "8f0a19747d9c47450c991096562889829595f21efa79ed395885e88be0a8ed73"
+  },
+  "limitations": [
+    "GT-aware post-hoc diagnostics only",
+    "0.10 IoU cutoff is descriptive, not a detection threshold",
+    "Low overlap is not proof of background or annotation error",
+    "No new inference, calibration, or threshold change"
+  ]
+}

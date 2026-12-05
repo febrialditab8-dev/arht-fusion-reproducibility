@@ -1,0 +1,22 @@
+{
+  "status": "RETROSPECTIVE_GROUPED_EXPORT_PASS",
+  "approval_sha256": "d0fe08fc81e42b616d841f5739bb57737419b02081de730661d3d3b5b4c4835b",
+  "created_utc": "2026-12-01T03:28:33.650762+00:00",
+  "images": 1129,
+  "split_counts": {
+    "test": 287,
+    "train": 632,
+    "val": 210
+  },
+  "artifacts": {
+    "data.yaml": "5f598710e4d82b3b5219129f46ac817c618e3db49947a727cafb89d40b1cf79d",
+    "arht_annotation_output\\arht_instance_associations.csv": "9aa98934cc3a5ade939e8ccfd3b203002db40832a7815a604fe8c3a71b65e0d1",
+    "arht_annotation_output\\association_working.json": "b91b03077b1ada3fabd851f260fac362b43299464afb9894f2c5aea16ddd2e08",
+    "R23_dataset_manifest.csv": "e70f0d224d4d3b25e7d3a5e996bba8d616bb1add0a96b48c30dd3bb1416357a9",
+    "R23_split_summary.csv": "db4ed84645331e6727fe2e2353a94e1596637c3196956fea3f346f62498c301d",
+    "R23_association_final_provenance.csv": "c663758536e5ff3c6ee3be7692c46ebb7c356931f1ef91023d78939be4038de7",
+    "R23_approval_candidate.json": "542f2a49ac1875b737c1699c98b422550014e200846c604f003132410c75264f"
+  },
+  "training_required": true,
+  "prospective_test": false
+}

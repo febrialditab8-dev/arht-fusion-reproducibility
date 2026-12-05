@@ -1,0 +1,4 @@
+detector_seed,images,detections_total,detector_cap_reached,persons_low_floor,persons_ge_025,heads_ge_025,torsos_ge_025,candidate_pairs,geometry_eligible,invalid_adaptive
+0,210,7454,0,2072,677,916,825,4871,1028,0
+1,210,8026,0,2476,675,913,819,4871,1023,0
+2,210,11632,0,3632,717,980,856,5539,1083,0

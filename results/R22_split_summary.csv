@@ -1,0 +1,6 @@
+﻿assigned_split,use_status,images,families,groups,head,torso,person
+test,eval_candidate_pending_verification,85,85,2,403,319,203
+test,excluded_possible_augmentation,606,202,2,3272,2595,1821
+train,included_train,1502,632,4,5555,4731,3418
+val,eval_candidate_pending_verification,57,57,1,266,246,210
+val,excluded_possible_augmentation,459,153,1,2011,1848,1512
