@@ -1,25 +1,17 @@
 # Data and model access
 
-## Campus dataset
+## Public code snapshot
 
-The grouped export has 1,129 images (head=4,826, torso=4,062, person=2,980). Class IDs: 0=head, 1=person, 2=torso. Original photo families were regrouped by session: S01–S04 training, S06 validation, S05/S07 retrospective test. 95 unmatched original photos were excluded. The seal and split summary are in `protocols/R23_dataset_seal.json` and `results/R23_split_summary.csv`. No raw images, association CSV/state, EXIF records or image-level provenance are redistributed here. Institutional permission and consent must be established before any raw dataset release; access procedure/contact still needs to be supplied by the authors. Do not claim a public dataset link exists.
+The public code and protocol repository is https://github.com/febrialditab8-dev/arht-fusion-reproducibility. The code snapshot used for the reported analyses is commit `118e2c57b496bc8efb6cf5ac2377c043432455ce`. This repository contains code, protocols, aggregate results, and artifact hashes. It does not contain campus images, trained checkpoints, the image-level split manifest, or full per-image prediction and pair records. Hashes identify files but do not grant access or permission.
 
-## Original Drive layout and private assets
+## Controlled requests for restricted audit artifacts
 
-See `provenance/required_assets.csv` for exact relative paths and SHA-256 values of the 3 YOLO11n checkpoints, 3 YOLO26n checkpoints, 3 ARHT inference bundles, 3 feature scalers, development/association/test ZIPs, and two CrowdHuman files. The original notebook default root is `/content/drive/MyDrive/hibah_bima/penelitian`. Local VS Code notebooks use `D:\HIBAH BIMA\DATASET`. Adapt only base paths when reproducing, not thresholds or checks. Historical effective JSON files retain original path strings for byte-level provenance. The inventory lists expected hashes, not copies of the assets.
+Reviewers seeking the frozen YOLO11n and ARHT inference checkpoints, fitted scalers, de-identified image-level split provenance, or per-image prediction and pair records should submit a request to the handling editor for manuscript IJIES 20267867. The request should list the specific artifacts and explain their use for independent auditing. The editor may forward it to the corresponding author without disclosing the reviewer's identity.
 
-Campus development ZIP contains training/validation bytes only; keep test ZIP separate until validation freeze. Original trained models, training logs, prediction and pair caches, GT JSON, and some per-image diagnostics are not in this package. `provenance/upstream_artifact_inventory.csv` explicitly lists recorded but omitted/unavailable upstream artifacts. Some original notebook inputs (including package hash sidecars, run completion markers, data manifests and association states) must be restored from the authorized research archive; the required-assets list is a **core asset check**, not an exhaustive full-pipeline preflight. Run each notebook's own preflight before enabling execution. New retraining may not reproduce exact old checkpoint hashes; use a separate experiment root, record new manifests, and never bypass original lock assertions.
+The corresponding author is Febri Aldi (febri_aldi@upiyptk.ac.id). The corresponding author will review the requested scope with the co-authors and the relevant institutional or data-rights authority. If the request is authorized, the author will provide only the minimum necessary, de-identified files through the journal's confidential file-transfer channel. For files too large for the portal, the author and editor will arrange a password-protected, access-limited transfer. Passwords will be sent separately through the editor. Original campus images, EXIF data, and the private mapping between de-identified IDs and source filenames are excluded from the review package.
 
-## CrowdHuman
+Access is not automatic. If a requested item cannot be authorized, the corresponding author will explain the restriction and provide any non-restricted manifest, hash, protocol, or aggregate substitute that can support the audit. Public release of restricted imagery or model files is not offered by this procedure.
 
-Obtain the full official validation split and annotation file under the original terms at https://www.crowdhuman.org/download.html. The acquired mirror was `https://huggingface.co/datasets/sshao0516/CrowdHuman`; matching published SHA-256 values are in `protocols/R42B_dataset_preflight.json`. Mirror uploader identity was not independently authenticated; verify bytes against the frozen protocol. No images, ODGT, external GT, or per-image detection cache is distributed. Do not reinterpret visible-body boxes as torso annotations. The summary results and aggregate curves are supplied as research-derived data for author review, subject to confirmation of publication rights.
+## External dataset
 
-## Check core assets privately
-
-From the extracted repo (CPU Colab or local), run:
-
-```bash
-python scripts/check_assets.py --base "/content/drive/MyDrive/hibah_bima/penelitian" --out /content/R61_asset_audit.csv
-```
-
-For Colab first mount Drive. This is a read-only byte audit; a missing file or mismatch returns an error and must not be ignored. Share only the small audit CSV with the research team, not dataset or checkpoint bytes, until release rights are confirmed. Only load trusted model weights. No automatic upload occurs.
+CrowdHuman files are not redistributed. They must be obtained from the dataset provider under its terms. The repository includes protocols and hashes to identify the evaluated files.
